@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- DOCUMENTO HTML: Define el inicio del archivo -->
+<html lang="es">
+
+<head>
+    <!-- METADATOS: Configuración técnica del navegador -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO DE LA PÁGINA: Es el nombre que aparece en la pestaña del navegador -->
+    <title>Mi Portafolio - Regina Vázquez</title>
+    
+    <!-- ENLACE A CSS: Conecta el archivo de estilos para dar formato a la página -->
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<!-- ETIQUETA BODY: Contiene todo lo que el usuario ve en la pantalla -->
+<body>
+
+    <!-- NAV: Barra de navegación para movernos por el sitio -->
+    <nav>
+        <!-- DIV: Un contenedor genérico para agrupar elementos -->
+        <div class="logo"><strong>Regina Vázquez</strong> | lic. comunicacion</div>
+        
+        <!-- UL: Lista desordenada (puntos) para los enlaces -->
+        <ul class="nav-links">
+            <!-- LI: Elemento de la lista -->
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#acerca">Acerca de Mi</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER: Cabecera principal o presentación del autor -->
+    <header>
+        <!-- SPAN: Etiqueta de línea para textos cortos o etiquetas decorativas -->
+        <div class="badge1">
+            <span class="badge">Conexion con audiencias</span>
+        </div>
+        <!-- H1: Título principal (solo debe haber uno por página) -->
+        <h1>Hola, soy Regina Vásquez</h1>
+        <!-- P: Párrafo de texto común -->
+        <p>comunicacion</p>
+    </header>
+
+    <!-- SECTION: Bloques temáticos de contenido (Proyectos) -->
+    <section id="proyectos">
+        <!-- H2: Título de nivel 2 para las secciones -->
+        <h2>Mis Proyectos</h2>
+        <div class="grid-proyectos">
+            
+            <!-- ARTICLE: Representa una pieza de contenido independiente (una tarjeta) -->
+            <article class="tarjeta">
+                <!-- IMG: Imagen del proyecto (utiliza el atributo src) -->
+                <img src="nuestros impresos.jpeg" alt="Código en pantalla">
+                <div class="contenido-tarjeta">
+                    <!-- H3: Título de nivel 3 para el nombre del proyecto -->
+                    <h3>Estrategia y aprendizaje</h3>
+                    <p>Desarrollo propuestas,con base en analizis,creatividad y mejora costante.</p>
+                </div>
+            </article>
+
+            <!-- Se repiten las tarjetas de proyectos -->
+            <article class="tarjeta">
+                <img src="logo.png" alt="Laptop">
+                <div class="contenido-tarjeta">
+                    <h3>Experiencias en marca</h3>
+                    <p>Nos enfocamos en crear ideasque trasmitan emocion y generar impacto en el publico.</p>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="estilo.png" alt="Teclado">
+                <div class="contenido-tarjeta">
+                    <h3>Identidad</h3>
+                    <p>Proyectamos una imagen coherente autentica y alineada en cada concepto que nesesites.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE HABILIDADES -->
+    <section id="habilidades" style="background-color: #f1f5f9;">
+        <h2>Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-item">Conexion con las personas</div>
+            <div class="skill-item">Aportacion de ideas creativas</div>
+            <div class="skill-item">Resolucion de problemas</div>
+            <div class="skill-item">Analizis de mi entorno</div>
+        </div>
+    </section>
+
+    <!-- SECTION DE CONTACTO -->
+    <section id="contacto">
+        <h2>Hablemos</h2>
+        <!-- FORM: Formulario para capturar datos del usuario -->
+        <form id="miFormulario">
+            <!-- INPUT: Campo de entrada de datos de una sola línea -->
+            <input type="text" placeholder="Tu Nombre" required>
+            <input type="email" placeholder="Tu Correo" required>
+            <!-- TEXTAREA: Campo de texto de varias líneas para mensajes largos -->
+            <textarea placeholder="Cuéntame sobre tu proyecto..." rows="5" required></textarea>
+            <!-- BUTTON: Botón para ejecutar una acción (como enviar) -->
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <!-- FOOTER: Pie de página para derechos de autor o información final -->
+    <footer style="text-align: center; padding: 20px; color: #64748b;">
+        <p>© 2026 - Plantilla Educativa para el grupo de Diseño Web</p>
+    </footer>
+
+<!--Script javascript-->
+    <script src="script.js"></script> 
+</body>
+</html>
+
+<------telefono 5612961830---->
